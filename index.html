@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarPool Dashboard - Trips</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>CarPool Dashboard</h1>
+            <div class="header-actions">
+                <button class="btn btn-primary" onclick="openNewTripModal()">+ New Trip</button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="trips-header">
+                <h2>Upcoming Trips</h2>
+                <div class="filters">
+                    <input type="text" placeholder="Search trips..." class="search-input">
+                    <select class="filter-select">
+                        <option>All Trips</option>
+                        <option>Today</option>
+                        <option>This Week</option>
+                        <option>This Month</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="trips-list">
+                <!-- Trip Card 1 -->
+                <a href="trip-details.html?id=1" class="trip-card">
+                    <div class="trip-card-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">JD</div>
+                            <div class="driver-details">
+                                <h3 class="driver-name">John Doe</h3>
+                                <span class="driver-status">Active Driver</span>
+                            </div>
+                        </div>
+                        <span class="trip-status status-upcoming">Upcoming</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="icon">📅</span>
+                                <span class="info-text">Monday, Oct 7, 2025</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">🕐</span>
+                                <span class="info-text">08:30 AM</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">👥</span>
+                                <span class="info-text">4 Passengers</span>
+                            </div>
+                        </div>
+                        <div class="trip-route">
+                            <span class="route-from">Downtown</span>
+                            <span class="route-arrow">→</span>
+                            <span class="route-to">Tech Park</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Trip Card 2 -->
+                <a href="trip-details.html?id=2" class="trip-card">
+                    <div class="trip-card-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">SA</div>
+                            <div class="driver-details">
+                                <h3 class="driver-name">Sarah Anderson</h3>
+                                <span class="driver-status">Active Driver</span>
+                            </div>
+                        </div>
+                        <span class="trip-status status-upcoming">Upcoming</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="icon">📅</span>
+                                <span class="info-text">Monday, Oct 7, 2025</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">🕐</span>
+                                <span class="info-text">09:00 AM</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">👥</span>
+                                <span class="info-text">3 Passengers</span>
+                            </div>
+                        </div>
+                        <div class="trip-route">
+                            <span class="route-from">North Station</span>
+                            <span class="route-arrow">→</span>
+                            <span class="route-to">Business District</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Trip Card 3 -->
+                <a href="trip-details.html?id=3" class="trip-card">
+                    <div class="trip-card-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">MK</div>
+                            <div class="driver-details">
+                                <h3 class="driver-name">Mike Kelly</h3>
+                                <span class="driver-status">Active Driver</span>
+                            </div>
+                        </div>
+                        <span class="trip-status status-in-progress">In Progress</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="icon">📅</span>
+                                <span class="info-text">Today</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">🕐</span>
+                                <span class="info-text">07:45 AM</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">👥</span>
+                                <span class="info-text">5 Passengers</span>
+                            </div>
+                        </div>
+                        <div class="trip-route">
+                            <span class="route-from">West End</span>
+                            <span class="route-arrow">→</span>
+                            <span class="route-to">Airport</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Trip Card 4 -->
+                <a href="trip-details.html?id=4" class="trip-card">
+                    <div class="trip-card-header">
+                        <div class="driver-info">
+                            <div class="driver-avatar">LM</div>
+                            <div class="driver-details">
+                                <h3 class="driver-name">Lisa Martinez</h3>
+                                <span class="driver-status">Active Driver</span>
+                            </div>
+                        </div>
+                        <span class="trip-status status-completed">Completed</span>
+                    </div>
+                    <div class="trip-card-body">
+                        <div class="trip-info">
+                            <div class="info-item">
+                                <span class="icon">📅</span>
+                                <span class="info-text">Sunday, Oct 6, 2025</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">🕐</span>
+                                <span class="info-text">06:00 PM</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="icon">👥</span>
+                                <span class="info-text">2 Passengers</span>
+                            </div>
+                        </div>
+                        <div class="trip-route">
+                            <span class="route-from">City Center</span>
+                            <span class="route-arrow">→</span>
+                            <span class="route-to">Suburbs</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <!-- New Trip Modal -->
+    <div id="newTripModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create New Trip</h2>
+                <button class="btn-close" onclick="closeNewTripModal()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <form id="newTripForm" class="modal-body">
+                <div class="form-section">
+                    <h3 class="form-section-title">Driver Information</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="driverName">Driver Name *</label>
+                            <input type="text" id="driverName" name="driverName" required placeholder="Enter driver name">
+                        </div>
+                        <div class="form-group">
+                            <label for="driverPhone">Driver Phone *</label>
+                            <input type="tel" id="driverPhone" name="driverPhone" required placeholder="+1 (555) 000-0000">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="vehicleType">Vehicle Type *</label>
+                            <input type="text" id="vehicleType" name="vehicleType" required placeholder="e.g., Toyota Camry">
+                        </div>
+                        <div class="form-group">
+                            <label for="totalSeats">Total Seats *</label>
+                            <input type="number" id="totalSeats" name="totalSeats" required min="1" max="15" placeholder="5">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">Trip Details</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="tripDate">Date *</label>
+                            <input type="date" id="tripDate" name="tripDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tripTime">Time *</label>
+                            <input type="time" id="tripTime" name="tripTime" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">Route Information</h3>
+                    <div class="form-group">
+                        <label for="pickupLocation">Pickup Location *</label>
+                        <input type="text" id="pickupLocation" name="pickupLocation" required placeholder="Enter pickup address">
+                    </div>
+                    <div class="form-group">
+                        <label for="dropoffLocation">Drop-off Location *</label>
+                        <input type="text" id="dropoffLocation" name="dropoffLocation" required placeholder="Enter drop-off address">
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 class="form-section-title">Additional Information</h3>
+                    <div class="form-group">
+                        <label for="tripNotes">Notes (Optional)</label>
+                        <textarea id="tripNotes" name="tripNotes" rows="3" placeholder="Any additional notes about the trip..."></textarea>
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" onclick="closeNewTripModal()">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Create Trip</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="modalOverlay" class="modal-overlay" onclick="closeNewTripModal()"></div>
+
+    <script src="index-script.js"></script>
+</body>
+</html>
